@@ -65,6 +65,10 @@
 		<string>UIInterfaceOrientationPortraitUpsideDown</string>
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
-	</array>
+  </array>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>音声入力のために使用します</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>音声入力のために使用します</string>
 </dict>
 </plist>
